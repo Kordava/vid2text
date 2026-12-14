@@ -1,0 +1,16 @@
+# Системные зависимости для Vid2Text
+# Установите их перед установкой Python-пакета
+
+# Ubuntu/Debian
+sudo apt update
+sudo apt install ffmpeg
+
+# macOS (с Homebrew)
+brew install ffmpeg
+
+# Windows
+# Скачайте FFmpeg с https://ffmpeg.org/download.html
+# Или используйте chocolatey: choco install ffmpeg
+
+# Проверка установки
+ffmpeg -version
